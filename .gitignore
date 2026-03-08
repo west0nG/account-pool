@@ -1,0 +1,22 @@
+# Ignore sensitive account data
+account-pool.csv
+active-accounts.txt
+batch-*-credentials.txt
+registration-log.md
+
+# Ignore node modules if any
+node_modules/
+
+# Ignore backup files
+*.bak
+*.backup
+*~
+
+# Ignore macOS files
+.DS_Store
+
+# Ignore editor files
+*.swp
+*.swo
+.vscode/
+.idea/
